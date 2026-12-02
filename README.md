@@ -58,3 +58,6 @@
 
 ## RAG基本流程学习
 <center><img src="RAG基本流程学习/fig/output.png"></center>
+
+## phisat2数据下载
+<center><img src="phisat2数据下载/fig/output.png"></center>

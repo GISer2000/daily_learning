@@ -1,0 +1,10 @@
+[phisat2]
+username = your
+password = your
+base_url = https://phisat2.insula.earth
+api_base = https://phisat2.insula.earth/secure/api/v2.0
+authorization_endpoint = https://identity.insula.earth/realms/phisat2/protocol/openid-connect/auth
+token_endpoint = https://identity.insula.earth/realms/phisat2/protocol/openid-connect/token
+redirect_uri = http://localhost:9207/auth
+client_id = api-client
+
