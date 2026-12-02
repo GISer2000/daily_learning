@@ -55,3 +55,6 @@
 
 ## 密度散点图评估模型预测性能
 <center><img src="密度散点图评估模型预测性能/fig/output.png"></center>
+
+## RAG基本流程学习
+<center><img src="RAG基本流程学习/fig/output.png"></center>
